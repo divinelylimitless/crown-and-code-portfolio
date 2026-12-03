@@ -9,3 +9,26 @@ function toggleDarkMode() {
     button.textContent = "🌙";
   }
 }
+// Case Study Mobile Navigation
+
+const caseMenuToggle = document.querySelector(
+  ".case-nav .menu-toggle"
+);
+
+const caseMenu = document.getElementById("case-menu");
+
+if (caseMenuToggle && caseMenu) {
+
+  caseMenuToggle.addEventListener("click", function () {
+
+    const isOpen = caseMenu.classList.toggle("active");
+
+    caseMenuToggle.setAttribute("aria-expanded", isOpen);
+
+    caseMenuToggle.textContent = isOpen
+      ? "Close ✕"
+      : "Menu ☰";
+
+  });
+
+}

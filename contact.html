@@ -1,18 +1,23 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Crown & Code</title>
+
+  <title>Contact | Crown & Code Studio</title>
+
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
 </head>
 
-<body>
+<body class="contact-page">
 
 <nav class="nav">
 
   <a href="index.html" class="logo">
-    <img src="./images/logo.PNG" alt="Crown & Code Logo">
+    <img src="./images/crown-code-logo-final.PNG"
+         alt="Crown & Code Studio Logo">
   </a>
 
   <div class="nav-links">
@@ -21,82 +26,300 @@
     <a href="about.html">About</a>
     <a href="projects.html">Projects</a>
     <a href="pricing.html">Pricing</a>
-    <a href="contact.html">Contact</a>
+    <a href="website-audit.html">Free Audit</a>
+    <a href="contact.html" aria-current="page">Contact</a>
   </div>
 
 </nav>
 
-<section class="contact-hero">
+<main class="contact-main">
 
-  <div class="contact-overlay">
+  <section class="contact-intro">
 
-    <div class="contact-left">
+    <span class="contact-eyebrow">
+      YOUR NEXT CHAPTER
+    </span>
 
-      <p class="hero-tag">LET’S CREATE SOMETHING BEAUTIFUL</p>
+    <h1>Let's build something meaningful.</h1>
 
-      <h1>Get In Touch</h1>
+    <p>
+      Every meaningful digital experience begins
+      with a conversation. Tell me about your vision,
+      and let's explore what we can create together.
+    </p>
 
-      <p class="hero-text">
-        Ready to create a website for your organisation, programme or brand?
-        Send an enquiry and I’ll get back to you.
+  </section>
+
+  <section class="contact-layout">
+
+    <div class="contact-information">
+
+      <span class="contact-eyebrow">
+        THE CONVERSATION STARTS HERE
+      </span>
+
+      <h2>Your vision.<br>Our next creation.</h2>
+
+      <p>
+        Whether you're launching a new business,
+        refreshing your digital presence or building
+        a platform for meaningful change, I'd love
+        to hear what you have in mind.
       </p>
 
-      <a class="btn" href="mailto:crownandcode.studio@gmail.com">
-        Email Crown & Code
-      </a>
+      <div class="contact-detail">
+
+        <span class="contact-label">01 — EMAIL</span>
+
+        <a href="mailto:crownandcode.studio@gmail.com">
+          crownandcode.studio@gmail.com
+        </a>
+
+      </div>
+
+      <div class="contact-detail">
+
+        <span class="contact-label">02 — LOCATION</span>
+
+        <p>Based in London, United Kingdom.</p>
+        <p>Working remotely with clients.</p>
+
+      </div>
+
+      <div class="contact-detail">
+
+        <span class="contact-label">03 — CONNECT</span>
+
+        <a href="https://www.instagram.com/crownandcode.studio/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Instagram — @crownandcode.studio
+        </a>
+
+      </div>
+
+      <div class="contact-note">
+
+        <p>
+          Not sure where to begin?
+        </p>
+
+        <a href="website-audit.html">
+          Request a free website audit
+        </a>
+
+      </div>
 
     </div>
 
-    <div class="contact-card">
+    <div class="enquiry-card">
 
-      <h2>Send an Enquiry</h2>
+      <span class="contact-eyebrow">
+        LET'S GET STARTED
+      </span>
 
-     <form
-  action="https://formspree.io/f/xbdejlnz"
-  method="POST"
-  class="contact-form">
-  <input type="hidden" name="_subject" value="New Crown & Code Website Enquiry">
-<input
-type="text"
-name="name"
-placeholder="Your Name"
-required>
+      <h2>Tell me about your project.</h2>
 
-<input
-type="email"
-name="email"
-placeholder="Email Address"
-required>
+      <p class="enquiry-intro">
+        Share a little about yourself, your brand
+        and what you'd like to achieve.
+      </p>
 
-<input
-type="text"
-name="subject"
-placeholder="Subject">
+      <form
+        action="https://formspree.io/f/xbdejlnz"
+        method="POST"
+        class="enquiry-form">
 
-<textarea
-name="message"
-placeholder="Tell me about your project..."
-required></textarea>
+        <input
+          type="hidden"
+          name="_subject"
+          value="New Crown & Code Website Enquiry">
 
-        <button class="btn" type="submit">
-          Send Enquiry
+        <div class="form-row">
+
+          <div class="form-group">
+
+            <label for="name">Full Name *</label>
+
+            <input
+              id="name"
+              type="text"
+              name="name"
+              autocomplete="name"
+              placeholder="Your full name"
+              required>
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="email">Email Address *</label>
+
+            <input
+              id="email"
+              type="email"
+              name="email"
+              autocomplete="email"
+              placeholder="Your email address"
+              required>
+
+          </div>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="business">Business or Organisation</label>
+
+          <input
+            id="business"
+            type="text"
+            name="business"
+            autocomplete="organization"
+            placeholder="Your brand or organisation name">
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="website">Existing Website</label>
+
+          <input
+            id="website"
+            type="url"
+            name="website"
+            placeholder="https://yourwebsite.com">
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="service">What are you interested in? *</label>
+
+          <select id="service" name="service" required>
+
+            <option value="" disabled selected>
+              Select a service
+            </option>
+
+            <option>The Digital Launch</option>
+            <option>The Digital Foundation</option>
+            <option>The Digital Impact</option>
+            <option>Digital Brand Refresh</option>
+            <option>Creative Direction</option>
+            <option>Website Maintenance</option>
+            <option>Custom Functionality</option>
+            <option>Not sure yet</option>
+
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="budget">Estimated Project Budget</label>
+
+          <select id="budget" name="budget">
+
+            <option value="" selected>
+              Select your estimated budget
+            </option>
+
+            <option>Under £200</option>
+            <option>£200 – £499</option>
+            <option>£500 – £999</option>
+            <option>£1,000 – £2,499</option>
+            <option>£2,500+</option>
+            <option>Open to discussion</option>
+
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="timeline">Preferred Timeline</label>
+
+          <select id="timeline" name="timeline">
+
+            <option value="" selected>
+              Select your preferred timeline
+            </option>
+
+            <option>As soon as possible</option>
+            <option>Within one month</option>
+            <option>Within three months</option>
+            <option>Flexible</option>
+
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="message">Tell me about your project *</label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Your vision, goals and what you would like to create..."
+            required></textarea>
+
+        </div>
+
+        <p class="form-privacy">
+          Your information will be used to respond
+          to your enquiry and discuss your project.
+        </p>
+
+        <button class="contact-submit" type="submit">
+          Start the Conversation &rarr;
         </button>
 
       </form>
 
     </div>
 
+  </section>
+
+  <section class="contact-closing">
+
+    <span class="contact-eyebrow">
+      CROWN & CODE STUDIO
+    </span>
+
+    <h2>Creativity. Technology. Purpose.</h2>
+
+    <p>
+      Where purpose meets design.
+      Where vision becomes digital.
+    </p>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+
+  <div class="footer-logo">
+    <img src="./images/crown-code-logo-final.PNG"
+         alt="Crown & Code Studio">
   </div>
 
-</section>
-<div class="footer-logo">
-  <img src="./images/logo.PNG" alt="Crown & Code Logo">
-</div>
-<footer class="footer">
-  <p>© 2026 Crown & Code — Built by Alicia Samuels</p>
+  <p>
+    © <span id="year">2026</span>
+    Crown & Code Studio — Built by Alicia Samuels
+  </p>
+
 </footer>
 
 <script src="script.js"></script>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
 
 </body>
 </html>

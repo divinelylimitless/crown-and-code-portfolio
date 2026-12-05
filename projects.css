@@ -8,7 +8,7 @@
 .projects-clean .project-card {
   width: 100%;
   max-width: none;
-  min-height: 520px;
+ min-height: auto;
   margin: 0;
   padding: 26px;
   border-radius: 26px;
@@ -54,4 +54,21 @@
     grid-template-columns: 1fr;
   }
 }
-images/**
+/* Refine portfolio card spacing */
+
+.projects-clean .project-card {
+  min-height: 0;
+  height: auto;
+}
+
+.projects-clean .project-card p {
+  flex-grow: 0;
+}
+
+.projects-clean .project-link {
+  margin-top: 24px;
+}
+
+.projects-clean {
+  align-items: start;
+}

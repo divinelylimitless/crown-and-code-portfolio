@@ -1,0 +1,390 @@
+
+/* SAMUELS ATELIER — CASE STUDY */
+
+.atelier-hero {
+  background: #30231c;
+  color: #f8f3ea;
+  text-align: center;
+  padding: 90px 24px;
+}
+
+.atelier-eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #94713d;
+  margin-bottom: 20px;
+}
+
+.atelier-hero .atelier-eyebrow,
+.atelier-cta .atelier-eyebrow {
+  color: #dfc28e;
+}
+
+.atelier-hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #f8f3ea;
+}
+
+.atelier-hero p {
+  line-height: 1.8;
+}
+
+.atelier-button {
+  display: inline-block;
+  background: #dfc28e;
+  color: #30231c;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 25px;
+  transition: background 0.3s ease;
+}
+
+.atelier-button:hover {
+  background: #f8f3ea;
+}
+
+.atelier-case {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 30px;
+  color: #30231c;
+}
+
+.atelier-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(48, 35, 28, 0.12);
+}
+
+.atelier-overview,
+.atelier-section {
+  max-width: 850px;
+  margin: 70px auto;
+}
+
+.atelier-case h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.3;
+  margin-bottom: 24px;
+}
+
+.atelier-case p,
+.atelier-case li {
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+.atelier-overview p,
+.atelier-section p {
+  margin-bottom: 18px;
+}
+
+.atelier-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background: #e8dccb;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.atelier-details h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #76552e;
+}
+
+.atelier-details p {
+  font-size: 0.95rem;
+}
+
+.atelier-section ul {
+  padding-left: 24px;
+}
+
+.atelier-section li {
+  margin-bottom: 12px;
+}
+
+.atelier-section li::marker {
+  color: #b89a62;
+}
+
+.atelier-cta {
+  background: #30231c;
+  color: #f8f3ea;
+  text-align: center;
+  padding: 65px 30px;
+  border-radius: 24px;
+  margin-top: 70px;
+}
+
+.atelier-cta h2 {
+  color: #f8f3ea;
+}
+
+.atelier-back {
+  display: block;
+  margin-top: 25px;
+  color: #dfc28e;
+  text-decoration: none;
+}
+
+.atelier-back:hover {
+  text-decoration: underline;
+}
+
+.atelier-button:focus-visible,
+.atelier-back:focus-visible {
+  outline: 3px solid #b89a62;
+  outline-offset: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .atelier-hero {
+    padding: 60px 20px;
+  }
+
+  .atelier-case {
+    padding: 35px 20px;
+  }
+
+  .atelier-details {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 25px 15px;
+  }
+
+  .atelier-overview,
+  .atelier-section {
+    margin: 45px auto;
+  }
+
+  .atelier-cta {
+    padding: 45px 20px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .atelier-details {
+    grid-template-columns: 1fr;
+  }
+
+  .atelier-button {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+}
+
+/* SAMUELS ATELIER — CASE STUDY */
+
+.atelier-hero {
+  background: #30231c;
+  color: #f8f3ea;
+  text-align: center;
+  padding: 90px 24px;
+}
+
+.atelier-eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #94713d;
+  margin-bottom: 20px;
+}
+
+.atelier-hero .atelier-eyebrow,
+.atelier-cta .atelier-eyebrow {
+  color: #dfc28e;
+}
+
+.atelier-hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #f8f3ea;
+}
+
+.atelier-hero p {
+  line-height: 1.8;
+}
+
+.atelier-button {
+  display: inline-block;
+  background: #dfc28e;
+  color: #30231c;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 25px;
+  transition: background 0.3s ease;
+}
+
+.atelier-button:hover {
+  background: #f8f3ea;
+}
+
+.atelier-case {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 30px;
+  color: #30231c;
+}
+
+.atelier-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(48, 35, 28, 0.12);
+}
+
+.atelier-overview,
+.atelier-section {
+  max-width: 850px;
+  margin: 70px auto;
+}
+
+.atelier-case h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.3;
+  margin-bottom: 24px;
+}
+
+.atelier-case p,
+.atelier-case li {
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+.atelier-overview p,
+.atelier-section p {
+  margin-bottom: 18px;
+}
+
+.atelier-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  background: #e8dccb;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.atelier-details h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #76552e;
+}
+
+.atelier-details p {
+  font-size: 0.95rem;
+}
+
+.atelier-section ul {
+  padding-left: 24px;
+}
+
+.atelier-section li {
+  margin-bottom: 12px;
+}
+
+.atelier-section li::marker {
+  color: #b89a62;
+}
+
+.atelier-cta {
+  background: #30231c;
+  color: #f8f3ea;
+  text-align: center;
+  padding: 65px 30px;
+  border-radius: 24px;
+  margin-top: 70px;
+}
+
+.atelier-cta h2 {
+  color: #f8f3ea;
+}
+
+.atelier-back {
+  display: block;
+  margin-top: 25px;
+  color: #dfc28e;
+  text-decoration: none;
+}
+
+.atelier-back:hover {
+  text-decoration: underline;
+}
+
+.atelier-button:focus-visible,
+.atelier-back:focus-visible {
+  outline: 3px solid #b89a62;
+  outline-offset: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .atelier-hero {
+    padding: 60px 20px;
+  }
+
+  .atelier-case {
+    padding: 35px 20px;
+  }
+
+  .atelier-details {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 25px 15px;
+  }
+
+  .atelier-overview,
+  .atelier-section {
+    margin: 45px auto;
+  }
+
+  .atelier-cta {
+    padding: 45px 20px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .atelier-details {
+    grid-template-columns: 1fr;
+  }
+
+  .atelier-button {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+}
+.atelier-cta p {
+  color: #f8f3ea;
+  opacity: 1;
+}
+.atelier-hero p:not(.atelier-eyebrow) {
+  color: #f8f3ea;
+  opacity: 1;
+}
